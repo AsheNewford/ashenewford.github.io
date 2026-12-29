@@ -8,7 +8,7 @@ tags:
   - The Course of Treatment
   - Story prompts
 # Placeholder until the book is live. Replace this one line with the real Amazon link; every link in the post uses it.
-amazon_url: "https://www.amazon.com/dp/REPLACE-WITH-ASIN"
+amazon_url: "https://www.amazon.com/dp/B0HW4WFP5S"
 ---
 
 <div style="text-align: center;">
